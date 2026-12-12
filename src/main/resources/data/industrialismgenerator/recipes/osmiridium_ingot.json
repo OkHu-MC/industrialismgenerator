@@ -1,0 +1,16 @@
+{
+  "type": "mekanism:compressing",
+  "chemicalInput": {
+    "amount": 1,
+    "gas": "mekanism:osmium"
+  },
+  "itemInput": {
+    "amount": 1,
+    "ingredient": {
+      "item": "industrialismgenerator:iridium_ingot"
+    }
+  },
+  "output": {
+    "item": "industrialismgenerator:osmiridium_ingot"
+  }
+}

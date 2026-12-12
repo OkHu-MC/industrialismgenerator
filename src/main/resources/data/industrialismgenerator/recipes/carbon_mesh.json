@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "CC"
+  ],
+  "key": {
+    "C": {
+      "item": "industrialismgenerator:carbon_fiber"
+    }
+  },
+  "result": {
+    "item": "industrialismgenerator:carbon_mesh",
+    "count": 1
+  }
+}

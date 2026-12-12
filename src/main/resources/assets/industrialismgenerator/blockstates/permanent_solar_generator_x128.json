@@ -1,0 +1,39 @@
+{
+  "multipart": [
+    {
+      "when": {
+        "facing": "north"
+      },
+      "apply": {
+        "model": "industrialismgenerator:block/permanent_solar_generator_x128"
+      }
+    },
+    {
+      "when": {
+        "facing": "east"
+      },
+      "apply": {
+        "model": "industrialismgenerator:block/permanent_solar_generator_x128",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "south"
+      },
+      "apply": {
+        "model": "industrialismgenerator:block/permanent_solar_generator_x128",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "west"
+      },
+      "apply": {
+        "model": "industrialismgenerator:block/permanent_solar_generator_x128",
+        "y": 270
+      }
+    }
+  ]
+}

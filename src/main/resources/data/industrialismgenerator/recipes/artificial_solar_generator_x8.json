@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "SSS",
+    "SPS",
+    "SSS"
+  ],
+  "key": {
+    "S": {
+      "item": "industrialismgenerator:artificial_solar_generator"
+    },
+    "P": {
+      "item": "mekanism:basic_induction_provider"
+    }
+  },
+  "result": {
+    "item": "industrialismgenerator:artificial_solar_generator_x8",
+    "count": 1
+  }
+}

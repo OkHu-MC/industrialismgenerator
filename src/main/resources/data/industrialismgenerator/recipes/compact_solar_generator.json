@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "CGC",
+    "GCG",
+    "ABA"
+  ],
+  "key": {
+    "C": {
+      "item": "mekanism:dust_coal"
+    },
+    "G": {
+      "item": "minecraft:glass"
+    },
+    "A": {
+      "item": "mekanism:basic_control_circuit"
+    },
+    "B": {
+      "item": "mekanismgenerators:advanced_solar_generator"
+    }
+  },
+  "result": {
+    "item": "industrialismgenerator:compact_solar_generator",
+    "count": 1
+  }
+}

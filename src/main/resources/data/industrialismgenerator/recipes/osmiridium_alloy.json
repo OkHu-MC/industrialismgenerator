@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "OCO",
+    "CAC",
+    "OCO"
+  ],
+  "key": {
+    "O": {
+      "item": "industrialismgenerator:osmiridium_ingot"
+    },
+    "C": {
+      "item": "industrialismgenerator:ferrospeculum_alloy_plate"
+    },
+    "A": {
+      "item": "minecraft:diamond"
+    }
+  },
+  "result": {
+    "item": "industrialismgenerator:osmiridium_alloy",
+    "count": 1
+  }
+}

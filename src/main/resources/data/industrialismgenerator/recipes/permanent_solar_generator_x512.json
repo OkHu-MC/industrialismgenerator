@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "CSC",
+    "SGS",
+    "CSC"
+  ],
+  "key": {
+    "C": {
+      "item": "industrialismgenerator:carbon_plate"
+    },
+    "S": {
+      "item": "industrialismgenerator:permanent_solar_generator_x128"
+    },
+    "G": {
+      "item": "mekanism:advanced_induction_cell"
+    }
+  },
+  "result": {
+    "item": "industrialismgenerator:permanent_solar_generator_x512",
+    "count": 1
+  }
+}

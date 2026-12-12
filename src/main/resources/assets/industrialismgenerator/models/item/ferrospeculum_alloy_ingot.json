@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "industrialismgenerator:item/ferrospeculum_alloy_ingot"
+  }
+}

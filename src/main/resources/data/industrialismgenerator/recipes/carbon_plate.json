@@ -1,0 +1,12 @@
+{
+  "type": "mekanism:enriching",
+  "input": {
+    "amount": 1,
+    "ingredient": {
+      "item": "industrialismgenerator:carbon_mesh"
+    }
+  },
+  "output": {
+    "item": "industrialismgenerator:carbon_plate"
+  }
+}

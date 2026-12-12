@@ -1,0 +1,45 @@
+# This is an example mods.toml file. It contains the data relating to the loading mods.
+# There are several mandatory fields (#mandatory), and many more that are optional (#optional).
+# The overall format is standard TOML format, v0.5.0.
+# Note that there are a couple of TOML lists in this file.
+# Find more information on toml format here:  https://github.com/toml-lang/toml
+# The name of the mod loader type to load - for regular FML @Mod mods it should be javafml
+modLoader="javafml"
+loaderVersion="[47,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="industrialismgenerator"
+version="1.0.0"
+displayName="Industrialism Generator"
+description='''
+IC2の太陽光発電機系をMekanism Generators向けにバックポートするmod
+'''
+
+[[dependencies.industrialismgenerator]]
+modId="forge"
+mandatory=true
+versionRange="[47,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.industrialismgenerator]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1,1.21)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.industrialismgenerator]]
+modId="mekanism"
+mandatory=true
+versionRange="[10.4,)"
+ordering="AFTER"
+side="BOTH"
+
+[[dependencies.industrialismgenerator]]
+modId="mekanismgenerators"
+mandatory=true
+versionRange="[10.4,)"
+ordering="AFTER"
+side="BOTH"

@@ -1,0 +1,12 @@
+{
+  "type": "mekanism:enriching",
+  "input": {
+    "amount": 1,
+    "ingredient": {
+      "item": "industrialismgenerator:ferrospeculum_alloy_ingot"
+    }
+  },
+  "output": {
+    "item": "industrialismgenerator:ferrospeculum_alloy_plate"
+  }
+}

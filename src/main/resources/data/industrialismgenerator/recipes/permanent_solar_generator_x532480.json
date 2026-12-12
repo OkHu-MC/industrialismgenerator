@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "CSC",
+    "SGS",
+    "CSC"
+  ],
+  "key": {
+    "C": {
+      "item": "industrialismgenerator:osmiridium_alloy"
+    },
+    "S": {
+      "item": "industrialismgenerator:permanent_solar_generator_x131072"
+    },
+    "G": {
+      "item": "industrialismgenerator:permanent_solar_generator_x8192"
+    }
+  },
+  "result": {
+    "item": "industrialismgenerator:permanent_solar_generator_x532480",
+    "count": 1
+  }
+}

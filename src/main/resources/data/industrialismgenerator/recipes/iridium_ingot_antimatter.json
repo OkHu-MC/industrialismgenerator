@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "C C",
+    "CCC",
+    "C C"
+  ],
+  "key": {
+    "C": {
+      "item": "mekanism:pellet_antimatter"
+    }
+  },
+  "result": {
+    "item": "industrialismgenerator:iridium_ingot",
+    "count": 1
+  }
+}

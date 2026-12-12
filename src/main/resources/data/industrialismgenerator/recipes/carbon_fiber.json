@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "CC",
+    "CC"
+  ],
+  "key": {
+    "C": {
+      "item": "mekanism:dust_coal"
+    }
+  },
+  "result": {
+    "item": "industrialismgenerator:carbon_fiber",
+    "count": 1
+  }
+}

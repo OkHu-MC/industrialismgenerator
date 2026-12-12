@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "up": "industrialismgenerator:block/permanent_solar_generator_x512_up",
+    "down": "industrialismgenerator:block/permanent_solar_generator_x512_down",
+    "north": "industrialismgenerator:block/permanent_solar_generator_x512_north",
+    "south": "industrialismgenerator:block/permanent_solar_generator_x512_south",
+    "east": "industrialismgenerator:block/permanent_solar_generator_x512_east",
+    "west": "industrialismgenerator:block/permanent_solar_generator_x512_west",
+    "particle": "industrialismgenerator:block/permanent_solar_generator_x512_up"
+  }
+}
